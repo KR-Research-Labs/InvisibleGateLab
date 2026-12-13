@@ -1,0 +1,9 @@
+Test project /tmp/b
+    Start 1: presets
+1/2 Test #1: presets ..........................   Passed    8.50 sec
+    Start 2: boundaries
+2/2 Test #2: boundaries .......................   Passed    0.00 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   8.51 sec

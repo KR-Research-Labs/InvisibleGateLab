@@ -1,0 +1,48 @@
+# Secrets & credentials (NEVER commit)
+github.txt
+*.token
+.env
+.env.*
+
+# Build directories
+build/
+build-debug/
+out/
+CMakeFiles/
+CMakeCache.txt
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Local experiment outputs & scratch files
+trial/
+replay/
+study/
+replicate/
+local-study/
+*.npz
+vergleich.csv
+opencl32.csv
+
+# Release packaging
+dist/
+release/
+*.zip
+
+# IDE & OS
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

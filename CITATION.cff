@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "The Invisible Gate 1.1 – Forschungsfassung"
+message: "Wenn Sie diese Software oder die enthaltenen Datensätze in wissenschaftlichen Arbeiten verwenden, zitieren Sie bitte wie folgt."
+type: software
+version: "1.1.0"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Krümmel"
+    given-names: "Ralf"
+    affiliation: "KR Research Labs"
+repository-code: "https://github.com/KR-Research-Labs/InvisibleGateLab"
+url: "https://github.com/KR-Research-Labs/InvisibleGateLab"
+keywords:
+  - agent-based-modeling
+  - dynamical-systems
+  - innovation-dynamics
+  - opencl
+  - c17
+  - scientific-computing
+  - reproducibility
+abstract: >-
+  Reproduzierbare C17/OpenCL-Simulationsumgebung, Win32-Forschungslabor und
+  Python-Validierungspipeline für das diskrete Mehrzustands- und
+  Netzwerkmodell „The Invisible Gate“ (Forschungsfassung 1.1) zur Untersuchung
+  gesellschaftlich realisierten Innovationspotenzials (Hypothesen H01–H11).
